@@ -21,5 +21,27 @@ public class Solution{
         numbers.stream().filter(n -> n >= 20).forEach(num -> System.out.print(num+", "));
         System.out.println();
 
+        //Map
+        //Convert String to uppercase
+        List<String> names = List.of("manoj", "rahul", "kiran");
+        System.out.print("Convert to Uppercase : ");
+        names.stream().map(n->n.toUpperCase()).forEach(name -> System.out.print(name+", "));
+        System.out.println();
+
+        //Sqaure each number in the list
+        System.out.print("Square Each number ");
+        numbers.stream().map(n->n * n).forEach(n -> System.out.print(n+", "));
+        System.out.println();
+
+        //Length of each string 
+        System.out.print("Length Each string ");
+        names.stream().map(n->n.length()).forEach(n -> System.out.print(n+", "));
+        System.out.println();
+
+        //Number to String
+        System.out.print("Number to string ");
+        numbers.stream().map(n->String.valueOf(n)).forEach(n -> System.out.print(n+", "));
+        System.out.println();
+
     }
 }
